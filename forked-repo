@@ -1,0 +1,8 @@
+curl -L https://api.github.com/repos/aniketjaiswar10a-netizen
+/mcino-Introduction-to-Git-and-GitHub
+curl -L https://api.github.com/repos/aniketjaiswar10a-netizen/mcino-Introduction-to-Git-and-GitHub | tee forked-repo
+"fork": true,
+"Aniket Jaiswar": "aniketjaiswar10a-netizen/mcino-Introduction-to-Git-and-GitHub",
+"parent": {
+  "Aniket Jaiswar": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
+}
